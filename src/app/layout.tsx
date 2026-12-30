@@ -14,13 +14,11 @@ export const metadata: Metadata = {
     title: 'kreeves online',
     description: 'all kreeves links - peep the art, fool (⁠˘⁠︶⁠˘⁠⁠)⁠.⁠｡⁠*⁠♡',
     type: 'website',
-    images: [{ url: '/og.png', width: 1200, height: 630, alt: 'kreeves online' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'kreeves online',
     description: 'all kreeves links - peep the art, fool (⁠˘⁠︶⁠˘⁠⁠)⁠.⁠｡⁠*⁠♡',
-    images: ['/og.png'],
   },
 };
 
