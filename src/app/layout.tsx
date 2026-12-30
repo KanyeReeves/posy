@@ -7,10 +7,21 @@ import './globals.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
-  title: { default: 'Posy · A beautiful link in bio', template: '%s' },
-  description: ENTITY_DESCRIPTION,
-  openGraph: { siteName: 'Posy', type: 'website', images: [{ url: '/brand/og.png', width: 1200, height: 630, alt: 'Posy: a link in bio that looks like you made it by hand' }] },
-  twitter: { card: 'summary_large_image', images: ['/brand/og.png'] },
+  title: { default: 'kreeves online', template: '%s' },
+  description: 'all kreeves links - peep the art, fool (⁠˘⁠︶⁠˘⁠⁠)⁠.⁠｡⁠*⁠♡',
+  openGraph: {
+    siteName: 'kreeves online',
+    title: 'kreeves online',
+    description: 'all kreeves links - peep the art, fool (⁠˘⁠︶⁠˘⁠⁠)⁠.⁠｡⁠*⁠♡',
+    type: 'website',
+    images: [{ url: '/og.png', width: 1200, height: 630, alt: 'kreeves online' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'kreeves online',
+    description: 'all kreeves links - peep the art, fool (⁠˘⁠︶⁠˘⁠⁠)⁠.⁠｡⁠*⁠♡',
+    images: ['/og.png'],
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
